@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SiPandu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Source+Serif+4:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <main class="page">
+      <nav class="site-nav">
+        <a class="site-nav__brand" href="index.html" aria-label="SiPandu">
+          <span class="site-nav__mark" aria-hidden="true"><span></span></span>
+          <span class="site-nav__brand-text">SiPandu</span>
+        </a>
+        <div class="site-nav__links">
+          <a class="site-nav__link site-nav__link--active" href="index.html">Cari</a>
+          <a class="site-nav__link" href="books.html">Daftar</a>
+        </div>
+      </nav>
+
+      <header class="hero">
+        <p class="hero__tag">PERPUS GEDONG DALEM</p>
+        <h1>Cari buku lebih cepat</h1>
+        <p class="hero__desc">Ketik judul buku, lalu ikuti arah raknya.</p>
+      </header>
+
+      <section class="card search-card">
+        <label for="titleInput">Judul buku</label>
+        <div class="search-row">
+          <input
+            id="titleInput"
+            type="text"
+            placeholder="Tulis judul buku"
+            autocomplete="off"
+          />
+          <button id="searchBtn" type="button">Cari</button>
+        </div>
+        <p class="hint" id="resultMeta">Tunggu sebentar...</p>
+        <ul id="resultList" class="result-list"></ul>
+      </section>
+
+      <section class="card guide-card" id="guideCard" hidden>
+        <h2>Langkah cari buku</h2>
+        <div id="selectedBook" class="selected-book"></div>
+        <div id="guideMeta" class="guide-meta"></div>
+        <ol id="guideSteps" class="guide-steps"></ol>
+      </section>
+
+      <section class="card shelf-card">
+        <div class="shelf-card__head">
+          <div>
+            <h2>Susunan rak</h2>
+            <p class="shelf-card__desc">Bagian yang menyala adalah tempat buku yang sedang dicari.</p>
+          </div>
+          <div class="shelf-card__legend">
+            <span><i class="shelf-dot shelf-dot--active"></i> Lokasi buku</span>
+            <span><i class="shelf-dot"></i> Bagian lain</span>
+          </div>
+        </div>
+
+        <div class="shelf-map" id="shelfMap" aria-label="Peta susunan rak buku">
+          <article class="shelf-cabinet" data-cabinet="cab1">
+            <div class="shelf-cabinet__title">Rak 1</div>
+            <div class="shelf-stack">
+              <div class="shelf-slot" data-slot="cab1-top-000">
+                <strong>000-099</strong>
+                <span>Bagian kiri atas</span>
+              </div>
+              <div class="shelf-slot" data-slot="cab1-top-100">
+                <strong>100-199</strong>
+                <span>Bagian kiri atas</span>
+              </div>
+              <div class="shelf-slot" data-slot="cab1-top-200">
+                <strong>200-299</strong>
+                <span>Bagian kiri atas</span>
+              </div>
+              <div class="shelf-slot" data-slot="cab1-mid-300">
+                <strong>300-399</strong>
+                <span>Baris kedua</span>
+              </div>
+              <div class="shelf-slot" data-slot="cab1-low-400">
+                <strong>400-499</strong>
+                <span>Baris ketiga</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shelf-cabinet" data-cabinet="cab2">
+            <div class="shelf-cabinet__title">Rak 2</div>
+            <div class="shelf-stack">
+              <div class="shelf-slot" data-slot="cab2-top-500">
+                <strong>500-599</strong>
+                <span>Baris atas</span>
+              </div>
+              <div class="shelf-slot shelf-slot--tall" data-slot="cab2-mid-600">
+                <strong>600-699</strong>
+                <span>Baris tengah</span>
+              </div>
+              <div class="shelf-slot" data-slot="cab2-low-700">
+                <strong>700-799</strong>
+                <span>Baris bawah</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shelf-cabinet" data-cabinet="cab3">
+            <div class="shelf-cabinet__title">Rak 3</div>
+            <div class="shelf-stack shelf-stack--wide">
+              <div class="shelf-slot shelf-slot--tall shelf-slot--large" data-slot="cab3-main-800">
+                <strong>800-899</strong>
+                <span>Bagian utama</span>
+              </div>
+              <div class="shelf-slot shelf-slot--corner" data-slot="cab3-corner-900">
+                <strong>900-999</strong>
+                <span>Pojok kanan bawah</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="flow">
+        <h2>Cara pakai</h2>
+        <div class="flow-grid">
+          <article>
+            <span>1</span>
+            <h3>Scan QR</h3>
+            <p>Buka halaman ini dari kode QR.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Cari judul</h3>
+            <p>Tulis nama buku yang dicari.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Ikuti arah</h3>
+            <p>Ikuti petunjuk sampai ketemu bukunya.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

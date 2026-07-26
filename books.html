@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SiPandu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Source+Serif+4:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <main class="page">
+      <nav class="site-nav">
+        <a class="site-nav__brand" href="index.html" aria-label="SiPandu">
+          <span class="site-nav__mark" aria-hidden="true"><span></span></span>
+          <span class="site-nav__brand-text">SiPandu</span>
+        </a>
+        <div class="site-nav__links">
+          <a class="site-nav__link" href="index.html">Cari</a>
+          <a class="site-nav__link site-nav__link--active" href="books.html">Daftar</a>
+        </div>
+      </nav>
+
+      <header class="hero">
+        <p class="hero__tag">DAFTAR BUKU</p>
+        <h1>Lihat semua buku</h1>
+        <p class="hero__desc">Daftar ini dikelompokkan supaya mudah dibaca.</p>
+      </header>
+
+      <section class="card search-card">
+        <label for="catalogInput">Cari buku</label>
+        <div class="catalog-toolbar">
+          <input id="catalogInput" class="catalog-input" type="text" placeholder="Cari judul, pengarang, atau nomor" autocomplete="off" />
+          <button id="catalogClearBtn" type="button">Reset</button>
+        </div>
+        <p class="catalog-summary" id="catalogSummary">Tunggu sebentar...</p>
+      </section>
+
+      <section class="class-list" id="classList"></section>
+    </main>
+
+    <script src="books.js"></script>
+  </body>
+</html>
